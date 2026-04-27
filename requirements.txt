@@ -8,3 +8,7 @@ django-filter==2.4.0
 Pillow==9.3.0
 PyJWT==2.1.0
 requests==2.26.0
+<<<<<<< HEAD
+djoser==2.2.0
+=======
+>>>>>>> 499d9925ef9bef4addaa9e263a8dd1320fcf7d15
