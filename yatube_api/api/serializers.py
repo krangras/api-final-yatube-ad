@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 from django.contrib.auth import get_user_model
 from posts.models import Comment, Follow, Group, Post
 from rest_framework import serializers
@@ -19,43 +18,16 @@ class PostSerializer(serializers.ModelSerializer):
 class GroupSerializer(serializers.ModelSerializer):
     class Meta:
         model = Group
-        fields = (
-            "id",
-            "title",
-            "slug",
-            "description",
-        )
-=======
-from rest_framework import serializers
-from rest_framework.relations import SlugRelatedField
-
-
-from posts.models import Comment, Post
-
-
-class PostSerializer(serializers.ModelSerializer):
-    author = SlugRelatedField(slug_field='username', read_only=True)
-
-    class Meta:
-        fields = '__all__'
-        model = Post
->>>>>>> 499d9925ef9bef4addaa9e263a8dd1320fcf7d15
+        fields = ("id", "title", "slug", "description")
 
 
 class CommentSerializer(serializers.ModelSerializer):
     author = serializers.SlugRelatedField(
-<<<<<<< HEAD
         read_only=True, slug_field="username"
     )
 
     class Meta:
-        fields = (
-            "id",
-            "author",
-            "post",
-            "text",
-            "created",
-        )
+        fields = ("id", "author", "post", "text", "created")
         model = Comment
         read_only_fields = ("post", "author")
 
@@ -88,11 +60,3 @@ class FollowSerializer(serializers.ModelSerializer):
                 "Нельзя подписаться на самого себя"
             )
         return value
-=======
-        read_only=True, slug_field='username'
-    )
-
-    class Meta:
-        fields = '__all__'
-        model = Comment
->>>>>>> 499d9925ef9bef4addaa9e263a8dd1320fcf7d15

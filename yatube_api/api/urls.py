@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 from django.urls import include, path
 from rest_framework.routers import DefaultRouter
 from rest_framework_simplejwt.views import (
@@ -27,9 +26,4 @@ urlpatterns = [
     ),
     path("v1/jwt/refresh/", TokenRefreshView.as_view(), name="token_refresh"),
     path("v1/jwt/verify/", TokenVerifyView.as_view(), name="token_verify"),
-=======
-from django.urls import path
-
-urlpatterns = [
->>>>>>> 499d9925ef9bef4addaa9e263a8dd1320fcf7d15
 ]

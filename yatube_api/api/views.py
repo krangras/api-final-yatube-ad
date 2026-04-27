@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 from django.shortcuts import get_object_or_404
 from posts.models import Follow, Group, Post
 from rest_framework import filters, mixins, permissions, viewsets
@@ -63,6 +62,3 @@ class FollowViewSet(
 
     def perform_create(self, serializer):
         serializer.save(user=self.request.user)
-=======
-# TODO:  Напишите свой вариант
->>>>>>> 499d9925ef9bef4addaa9e263a8dd1320fcf7d15
