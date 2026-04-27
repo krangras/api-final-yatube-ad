@@ -1,0 +1,35 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.Python
+
+# База данных
+*.sqlite3
+db.sqlite3
+
+# Файлы окружения
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Логи
+*.log
+
+# Медиа и статика
+media/
+static/
+
+# Миграции (опционально, лучше не игнорить)
+# */migrations/
+EOF
